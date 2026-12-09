@@ -1,0 +1,34 @@
+{
+  "model_name": "Random Forest",
+  "best_params": {
+    "model__n_estimators": 100,
+    "model__min_samples_leaf": 4,
+    "model__max_features": "log2",
+    "model__max_depth": 10
+  },
+  "threshold": 0.5034854563339937,
+  "target_recall": 0.9,
+  "cv_roc_auc": 0.9309730057155532,
+  "test_metrics": {
+    "accuracy": 0.8804347826086957,
+    "precision": 0.8703703703703703,
+    "recall": 0.9215686274509803,
+    "f1": 0.8952380952380953,
+    "roc_auc": 0.9314921090387374
+  },
+  "feature_importance": {
+    "ST_Slope": 0.11593735054997603,
+    "ChestPainType": 0.03529411764705875,
+    "Sex": 0.019858919177427003,
+    "ExerciseAngina": 0.018758967001434635,
+    "Oldpeak": 0.014365136298421755,
+    "MaxHR": 0.00732902917264458,
+    "FastingBS": 0.0071437111429937025,
+    "RestingBP": 0.007107843137254838,
+    "Age": 0.005099234815877507,
+    "RestingECG": 0.004973696795791432,
+    "Cholesterol": 0.004348995695839258
+  },
+  "n_rows": 918,
+  "sklearn_version": "1.7.2"
+}
