@@ -1,4 +1,4 @@
-Live demo: https://your-app.streamlit.app
+Live demo: https://heartdiseaseprediction-yytsk5keac4qq5pczp3fof.streamlit.app/
                             
               ❤️ Heart Disease Prediction
 
